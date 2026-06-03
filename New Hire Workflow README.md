@@ -22,7 +22,8 @@ This lab demonstrates the design and execution of an automated enterprise joiner
    ├── Terry.Manager  (Standard Persona: No Elevated Privileges)
    └── HR-Admin       (Privileged Persona: Active User Administrator Role)
 ```
- 
+ <img width="672" height="740" alt="image" src="https://github.com/user-attachments/assets/41569294-b473-4a9e-ad52-6d15dbafd0fc" />
+
 ---
  
 ## 🛠️ Prerequisites & Lab Environment Spec
